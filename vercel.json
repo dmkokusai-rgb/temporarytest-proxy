@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/column",
+      "destination": "/column/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/column/:path*",
+      "destination": "http://back.temporarytest000001.com/column/:path*"
+    },
+    {
+      "source": "/:path*",
+      "destination": "http://xserver.temporarytest000001.com/:path*"
+    }
+  ]
+}
